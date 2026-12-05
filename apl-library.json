@@ -1,0 +1,20 @@
+{
+  "name": "scaleway_core",
+  "package": "scaleway-core",
+  "version": "1.0.0",
+  "title": "مكتبة scaleway_core — مكتبة scaleway_core للغة APL للغة APL",
+  "description": "مكتبة scaleway_core للغة APL. كلمات عربية للغة APL تلف حزمة scaleway_core.",
+  "entry": "scaleway_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scaleway-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scaleway_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scaleway_core"
+}
